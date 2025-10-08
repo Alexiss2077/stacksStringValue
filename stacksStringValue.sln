@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36202.13 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "stacksStringValue", "stacksStringValue\stacksStringValue.csproj", "{092A5256-4B3F-4790-8DFF-B948FED4B82D}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{092A5256-4B3F-4790-8DFF-B948FED4B82D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{092A5256-4B3F-4790-8DFF-B948FED4B82D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{092A5256-4B3F-4790-8DFF-B948FED4B82D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{092A5256-4B3F-4790-8DFF-B948FED4B82D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {81D817EF-05D4-46A4-BABE-BF769AB40DB4}
+	EndGlobalSection
+EndGlobal
